@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PromptEdit — One marketplace for every AI tool creators need. Pay only for what you use. No subscription required."
+    />
+    <title>PromptEdit — The AI Marketplace Built for Creators</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  </head>
+  <body class="mesh-bg">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
+
+  <header
+    id="nav"
+    class="fixed inset-x-0 top-0 z-50 border-b border-transparent transition-all duration-300"
+  >
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+      <a href="#" class="flex items-center gap-2 font-display text-lg font-bold tracking-tight text-white">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-accent to-violet-400 text-sm">PE</span>
+        PromptEdit
+      </a>
+
+      <nav class="hidden items-center gap-8 text-sm text-gray-400 md:flex" aria-label="Main">
+        <a href="#tools" class="transition hover:text-white">AI Tools</a>
+        <a href="#how" class="transition hover:text-white">How it works</a>
+        <a href="#templates" class="transition hover:text-white">Templates</a>
+        <a href="#pricing" class="transition hover:text-white">Pricing</a>
+        <a href="#faq" class="transition hover:text-white">FAQ</a>
+      </nav>
+
+      <div class="hidden items-center gap-3 md:flex">
+        <a href="#pricing" class="btn-secondary py-2.5 text-xs">View pricing</a>
+        <a href="https://promptedit.com" target="_blank" rel="noopener noreferrer" class="btn-primary py-2.5 text-xs">Get started</a>
+      </div>
+
+      <button
+        id="menu-btn"
+        type="button"
+        class="rounded-lg border border-white/10 p-2 text-gray-300 md:hidden"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open menu"
+      >
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-white/10 bg-surface-raised px-4 py-4 md:hidden" role="dialog" aria-label="Mobile navigation">
+      <nav class="flex flex-col gap-3 text-sm">
+        <a href="#tools" class="py-2 text-gray-300">AI Tools</a>
+        <a href="#how" class="py-2 text-gray-300">How it works</a>
+        <a href="#templates" class="py-2 text-gray-300">Templates</a>
+        <a href="#pricing" class="py-2 text-gray-300">Pricing</a>
+        <a href="#faq" class="py-2 text-gray-300">FAQ</a>
+        <a href="https://promptedit.com" target="_blank" rel="noopener noreferrer" class="btn-primary mt-2 text-center">Get started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
+      <div class="absolute inset-0 grid-pattern opacity-40" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-3xl text-center" data-reveal>
+          <p class="section-label">ContentCreator.com marketplace</p>
+          <h1 class="font-display text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-6xl lg:text-7xl">
+            Every AI tool.<br />
+            <span class="gradient-text">One intuitive place.</span>
+          </h1>
+          <p class="mx-auto mt-6 max-w-2xl text-lg text-gray-400 sm:text-xl">
+            Stop juggling subscriptions. Access Veo, Kling, ElevenLabs, Suno, and 50+ more models — pay only for the credits you actually use.
+          </p>
+          <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a href="https://promptedit.com" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto">
+              Start creating — no subscription
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+            </a>
+            <a href="#tools" class="btn-secondary w-full sm:w-auto">Explore the toolkit</a>
+          </div>
+          <ul class="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm text-gray-500">
+            <li class="flex items-center gap-2"><span class="text-mint">✓</span> No monthly lock-in</li>
+            <li class="flex items-center gap-2"><span class="text-mint">✓</span> Commercial use included</li>
+            <li class="flex items-center gap-2"><span class="text-mint">✓</span> 30-day money-back</li>
+          </ul>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="relative mx-auto mt-16 max-w-4xl" data-reveal>
+          <div class="absolute -inset-4 rounded-3xl bg-gradient-to-r from-accent/20 to-mint/10 blur-2xl" aria-hidden="true"></div>
+          <div class="card relative overflow-hidden p-1">
+            <div class="flex items-center gap-2 border-b border-white/8 bg-surface-overlay px-4 py-3">
+              <span class="h-3 w-3 rounded-full bg-red-400/80"></span>
+              <span class="h-3 w-3 rounded-full bg-yellow-400/80"></span>
+              <span class="h-3 w-3 rounded-full bg-green-400/80"></span>
+              <span class="ml-4 text-xs text-gray-500">promptedit.com — AI workspace</span>
+            </div>
+            <div class="grid gap-3 p-4 sm:grid-cols-3">
+              <div class="rounded-xl bg-gradient-to-br from-violet-900/50 to-surface p-4">
+                <p class="text-xs font-medium text-accent-light">Image</p>
+                <p class="mt-1 font-semibold text-white">Nano Banana Pro</p>
+                <p class="mt-2 text-xs text-gray-500">Thumbnails · Ads · Clones</p>
+              </div>
+              <div class="rounded-xl bg-gradient-to-br from-emerald-900/40 to-surface p-4 sm:-translate-y-2">
+                <p class="text-xs font-medium text-mint">Video</p>
+                <p class="mt-1 font-semibold text-white">Veo · Kling · Seedance</p>
+                <p class="mt-2 text-xs text-gray-500">Reels · Cinematic · VFX</p>
+              </div>
+              <div class="rounded-xl bg-gradient-to-br from-rose-900/40 to-surface p-4">
+                <p class="text-xs font-medium text-rose-300">Audio</p>
+                <p class="mt-1 font-semibold text-white">ElevenLabs · Suno</p>
+                <p class="mt-2 text-xs text-gray-500">Voice · Music · SFX</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social proof -->
+    <section class="border-y border-white/8 bg-surface-raised/50 py-10" aria-label="Platform stats">
+      <div class="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-4 sm:grid-cols-4 sm:px-6">
+        <div class="text-center" data-reveal>
+          <p class="font-display text-3xl font-bold text-white sm:text-4xl">50+</p>
+          <p class="mt-1 text-sm text-gray-500">AI models in one place</p>
+        </div>
+        <div class="text-center" data-reveal>
+          <p class="font-display text-3xl font-bold text-white sm:text-4xl">100k+</p>
+          <p class="mt-1 text-sm text-gray-500">Editing templates</p>
+        </div>
+        <div class="text-center" data-reveal>
+          <p class="font-display text-3xl font-bold text-white sm:text-4xl">60k+</p>
+          <p class="mt-1 text-sm text-gray-500">Sound effects</p>
+        </div>
+        <div class="text-center" data-reveal>
+          <p class="font-display text-3xl font-bold text-white sm:text-4xl">$0</p>
+          <p class="mt-1 text-sm text-gray-500">Required subscription</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="py-20 sm:py-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center" data-reveal>
+          <p class="section-label">The problem</p>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Subscriptions add up. Creativity shouldn't.</h2>
+          <p class="mt-4 text-gray-400">Most creators pay for 5–10 separate AI tools they barely touch each month. PromptEdit is the grocery store for AI — one cart, one checkout, one interface.</p>
+        </div>
+        <div class="mt-14 grid gap-6 lg:grid-cols-2">
+          <article class="card p-6 sm:p-8" data-reveal>
+            <p class="text-sm font-semibold uppercase tracking-wider text-red-400">Without PromptEdit</p>
+            <ul class="mt-6 space-y-4 text-gray-400">
+              <li class="flex gap-3"><span class="text-red-400">×</span> $20–50/mo per tool × many tools</li>
+              <li class="flex gap-3"><span class="text-red-400">×</span> Different UI for every platform</li>
+              <li class="flex gap-3"><span class="text-red-400">×</span> Paying for unused monthly limits</li>
+              <li class="flex gap-3"><span class="text-red-400">×</span> Hunting assets across the web</li>
+            </ul>
+          </article>
+          <article class="card border-accent/30 bg-accent/5 p-6 sm:p-8" data-reveal>
+            <p class="text-sm font-semibold uppercase tracking-wider text-mint">With PromptEdit</p>
+            <ul class="mt-6 space-y-4 text-gray-300">
+              <li class="flex gap-3"><span class="text-mint">✓</span> Pay-as-you-go credits — like fuel for your car</li>
+              <li class="flex gap-3"><span class="text-mint">✓</span> One familiar workspace for every model</li>
+              <li class="flex gap-3"><span class="text-mint">✓</span> Same quality as each tool's native site</li>
+              <li class="flex gap-3"><span class="text-mint">✓</span> 100k+ templates bundled with Pro</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools -->
+    <section id="tools" class="border-t border-white/8 bg-surface-raised/30 py-20 sm:py-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="max-w-2xl" data-reveal>
+          <p class="section-label">AI toolkit</p>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Create anything. From one dashboard.</h2>
+          <p class="mt-4 text-gray-400">Browse by what you're making — not by which company built the model.</p>
+        </div>
+
+        <div class="mt-10 flex flex-wrap gap-2" role="tablist" aria-label="Tool categories">
+          <button type="button" data-tool-tab="image" class="rounded-full border border-accent bg-accent/10 px-4 py-2 text-sm font-medium text-white" role="tab" aria-selected="true">Image</button>
+          <button type="button" data-tool-tab="video" class="rounded-full border border-transparent px-4 py-2 text-sm font-medium text-gray-400" role="tab" aria-selected="false">Video</button>
+          <button type="button" data-tool-tab="audio" class="rounded-full border border-transparent px-4 py-2 text-sm font-medium text-gray-400" role="tab" aria-selected="false">Audio</button>
+          <button type="button" data-tool-tab="plugins" class="rounded-full border border-transparent px-4 py-2 text-sm font-medium text-gray-400" role="tab" aria-selected="false">Plugins</button>
+        </div>
+
+        <div id="tools-panels" class="mt-8">
+          <div data-tool-panel="image" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="card group p-5 transition hover:border-accent/40" data-reveal>
+              <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-violet-500/20 text-lg">🖼</div>
+              <h3 class="font-semibold text-white">AI Clones &amp; Portraits</h3>
+              <p class="mt-2 text-sm text-gray-500">Consistent character looks across campaigns.</p>
+            </article>
+            <article class="card group p-5 transition hover:border-accent/40" data-reveal>
+              <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-violet-500/20 text-lg">📱</div>
+              <h3 class="font-semibold text-white">Social &amp; Ads</h3>
+              <p class="mt-2 text-sm text-gray-500">Scroll-stopping visuals sized for every platform.</p>
+            </article>
+            <article class="card group p-5 transition hover:border-accent/40" data-reveal>
+              <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-violet-500/20 text-lg">▶</div>
+              <h3 class="font-semibold text-white">YouTube Thumbnails</h3>
+              <p class="mt-2 text-sm text-gray-500">High-CTR covers without a design team.</p>
+            </article>
+          </div>
+
+          <div data-tool-panel="video" class="hidden grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="card p-5" data-reveal>
+              <h3 class="font-semibold text-white">Clone Videos</h3>
+              <p class="mt-2 text-sm text-gray-500">Veo, Kling, Seedance — cinematic output.</p>
+            </article>
+            <article class="card p-5" data-reveal>
+              <h3 class="font-semibold text-white">Reels &amp; TikToks</h3>
+              <p class="mt-2 text-sm text-gray-500">Short-form content at production speed.</p>
+            </article>
+            <article class="card p-5" data-reveal>
+              <h3 class="font-semibold text-white">Video Ads</h3>
+              <p class="mt-2 text-sm text-gray-500">Commercial-ready spots from a prompt.</p>
+            </article>
+          </div>
+
+          <div data-tool-panel="audio" class="hidden grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="card p-5" data-reveal>
+              <h3 class="font-semibold text-white">AI Voiceovers</h3>
+              <p class="mt-2 text-sm text-gray-500">ElevenLabs-quality narration on demand.</p>
+            </article>
+            <article class="card p-5" data-reveal>
+              <h3 class="font-semibold text-white">Music Generation</h3>
+              <p class="mt-2 text-sm text-gray-500">Suno-powered tracks matched to your edit.</p>
+            </article>
+            <article class="card p-5" data-reveal>
+              <h3 class="font-semibold text-white">Sound Effects</h3>
+              <p class="mt-2 text-sm text-gray-500">Custom SFX without digging through libraries.</p>
+            </article>
+          </div>
+
+          <div data-tool-panel="plugins" class="hidden">
+            <article class="card flex flex-col gap-6 p-6 sm:flex-row sm:items-center sm:p-8" data-reveal>
+              <div class="flex-1">
+                <h3 class="font-display text-xl font-bold text-white">Edit inside Premiere &amp; DaVinci</h3>
+                <p class="mt-3 text-gray-400">Generate AI assets directly in your NLE — no browser tab hopping. Drop results straight onto your timeline.</p>
+              </div>
+              <div class="flex gap-3">
+                <span class="rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium">Premiere Pro</span>
+                <span class="rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium">DaVinci Resolve</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="py-20 sm:py-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center" data-reveal>
+          <p class="section-label">How it works</p>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Three steps. Zero subscription trap.</h2>
+        </div>
+        <ol class="mt-14 grid gap-8 md:grid-cols-3">
+          <li class="card relative p-6 text-center sm:p-8" data-reveal>
+            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent/20 font-display text-lg font-bold text-accent-light">1</span>
+            <h3 class="mt-4 font-semibold text-white">Pick your tools</h3>
+            <p class="mt-2 text-sm text-gray-500">Browse image, video, and audio models in one marketplace UI.</p>
+          </li>
+          <li class="card relative p-6 text-center sm:p-8" data-reveal>
+            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent/20 font-display text-lg font-bold text-accent-light">2</span>
+            <h3 class="mt-4 font-semibold text-white">Buy credits</h3>
+            <p class="mt-2 text-sm text-gray-500">Load up only what you need. Credits work across every tool on the site.</p>
+          </li>
+          <li class="card relative p-6 text-center sm:p-8" data-reveal>
+            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent/20 font-display text-lg font-bold text-accent-light">3</span>
+            <h3 class="mt-4 font-semibold text-white">Create &amp; export</h3>
+            <p class="mt-2 text-sm text-gray-500">Download for commercial projects. Plugin users drop straight into the timeline.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Templates -->
+    <section id="templates" class="border-t border-white/8 bg-surface-raised/30 py-20 sm:py-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid items-end gap-10 lg:grid-cols-2">
+          <div data-reveal>
+            <p class="section-label">Pro bonus</p>
+            <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">100,000+ assets. Hollywood polish. Indie budget.</h2>
+            <p class="mt-4 text-gray-400">Subscribe to unlock the Content Creator Templates Library — LUTs, SFX, titles, overlays, and motion backgrounds compatible with every major editor.</p>
+            <a href="#pricing" class="btn-primary mt-8 inline-flex">Unlock the library</a>
+          </div>
+          <div class="grid grid-cols-2 gap-3" data-reveal>
+            <div class="card p-4">
+              <p class="text-2xl font-bold text-accent-light">4k+</p>
+              <p class="text-sm text-gray-500">Cinematic LUTs</p>
+            </div>
+            <div class="card p-4">
+              <p class="text-2xl font-bold text-mint">60k+</p>
+              <p class="text-sm text-gray-500">Sound effects</p>
+            </div>
+            <div class="card p-4">
+              <p class="text-2xl font-bold text-rose-300">3k+</p>
+              <p class="text-sm text-gray-500">Text animations</p>
+            </div>
+            <div class="card p-4">
+              <p class="text-2xl font-bold text-amber-300">5k+</p>
+              <p class="text-sm text-gray-500">Motion backgrounds</p>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="card mt-14 border-l-4 border-l-accent p-6 sm:p-8" data-reveal>
+          <p class="text-lg text-gray-300">"My daughter and I got more editing work done in 3 hours than we normally do in 3 days."</p>
+          <footer class="mt-4 text-sm text-gray-500">— Hilda Schlueter, Online Course Creator</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-20 sm:py-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center" data-reveal>
+          <p class="section-label">Pricing</p>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Simple plans. No surprises.</h2>
+          <p class="mt-4 text-gray-400">Start with a one-time credit pack or go Pro for monthly credits + the full template library.</p>
+        </div>
+
+        <div class="mx-auto mt-8 flex w-fit rounded-full border border-white/10 bg-surface-raised p-1" role="group" aria-label="Billing type">
+          <button type="button" data-billing="onetime" class="rounded-full bg-white/10 px-5 py-2 text-sm font-medium text-white">One-time</button>
+          <button type="button" data-billing="monthly" class="rounded-full px-5 py-2 text-sm font-medium text-gray-400">Monthly Pro</button>
+        </div>
+
+        <div id="pricing-grid" class="mx-auto mt-10 grid max-w-lg gap-6">
+          <article data-plan="onetime" class="card flex flex-col p-6 sm:p-8" data-reveal>
+            <p class="text-sm font-medium text-gray-500">Student starter</p>
+            <p class="mt-2 font-display text-4xl font-bold text-white">$98</p>
+            <p class="text-sm text-mint">$110 worth of AI credits · Save 10%</p>
+            <ul class="mt-6 flex-1 space-y-3 text-sm text-gray-400">
+              <li class="flex gap-2"><span class="text-mint">✓</span> Use on any tool sitewide</li>
+              <li class="flex gap-2"><span class="text-mint">✓</span> No subscription required</li>
+              <li class="flex gap-2"><span class="text-mint">✓</span> Top up anytime</li>
+            </ul>
+            <a href="https://promptedit.com" target="_blank" rel="noopener noreferrer" class="btn-primary mt-8 w-full text-center">Get credit pack</a>
+          </article>
+
+          <article data-plan="monthly" class="card hidden flex flex-col border-accent/40 bg-gradient-to-b from-accent/10 to-transparent p-6 sm:p-8" data-reveal>
+            <p class="text-sm font-medium text-accent-light">Best value</p>
+            <p class="mt-2 font-display text-4xl font-bold text-white">$39<span class="text-lg font-normal text-gray-500">/mo</span></p>
+            <p class="text-sm text-mint">$49 credits monthly + 10% off top-ups</p>
+            <ul class="mt-6 flex-1 space-y-3 text-sm text-gray-400">
+              <li class="flex gap-2"><span class="text-mint">✓</span> 100k+ template library access</li>
+              <li class="flex gap-2"><span class="text-mint">✓</span> Faster generation speeds</li>
+              <li class="flex gap-2"><span class="text-mint">✓</span> Run multiple generations at once</li>
+              <li class="flex gap-2"><span class="text-mint">✓</span> Cancel anytime</li>
+            </ul>
+            <a href="https://promptedit.com" target="_blank" rel="noopener noreferrer" class="btn-primary mt-8 w-full text-center">Start Pro — 30-day guarantee</a>
+          </article>
+
+        </div>
+
+        <p class="mt-8 text-center text-xs text-gray-600" data-reveal>
+          30-day money-back on unused credits · Spent credits are non-refundable (like gas in your tank)
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="border-t border-white/8 bg-surface-raised/30 py-20 sm:py-28">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center" data-reveal>
+          <p class="section-label">FAQ</p>
+          <h2 class="font-display text-3xl font-bold text-white">Questions creators ask</h2>
+        </div>
+        <div class="mt-10 space-y-3" data-reveal>
+          <div data-faq-item class="card overflow-hidden">
+            <button type="button" data-faq class="flex w-full items-center justify-between gap-4 p-5 text-left font-medium text-white" aria-expanded="false">
+              Is the quality the same as using each tool's website?
+              <svg data-faq-icon class="h-5 w-5 shrink-0 text-gray-500 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <div data-faq-panel class="hidden border-t border-white/8 px-5 pb-5 text-sm text-gray-400">
+              Yes — identical output. You're accessing the same APIs on a pay-per-use basis instead of separate subscriptions.
+            </div>
+          </div>
+          <div data-faq-item class="card overflow-hidden">
+            <button type="button" data-faq class="flex w-full items-center justify-between gap-4 p-5 text-left font-medium text-white" aria-expanded="false">
+              Can I use creations commercially?
+              <svg data-faq-icon class="h-5 w-5 shrink-0 text-gray-500 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <div data-faq-panel class="hidden border-t border-white/8 px-5 pb-5 text-sm text-gray-400">
+              Absolutely. Everything you create during an active membership is cleared for commercial use — no extra licensing fees.
+            </div>
+          </div>
+          <div data-faq-item class="card overflow-hidden">
+            <button type="button" data-faq class="flex w-full items-center justify-between gap-4 p-5 text-left font-medium text-white" aria-expanded="false">
+              Will templates work in my editor?
+              <svg data-faq-icon class="h-5 w-5 shrink-0 text-gray-500 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <div data-faq-panel class="hidden border-t border-white/8 px-5 pb-5 text-sm text-gray-400">
+              Yes. Assets are compatible with all major NLEs — drag, drop, and customize. Platform-specific packs are labeled clearly.
+            </div>
+          </div>
+          <div data-faq-item class="card overflow-hidden">
+            <button type="button" data-faq class="flex w-full items-center justify-between gap-4 p-5 text-left font-medium text-white" aria-expanded="false">
+              How do I cancel?
+              <svg data-faq-icon class="h-5 w-5 shrink-0 text-gray-500 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <div data-faq-panel class="hidden border-t border-white/8 px-5 pb-5 text-sm text-gray-400">
+              Cancel anytime from your account or email <a href="mailto:support@contentcreator.com" class="text-accent-light underline">support@contentcreator.com</a>. Refunds on unused credits within 30 days.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 sm:py-28">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="relative overflow-hidden rounded-3xl border border-accent/30 bg-gradient-to-br from-accent/20 via-surface-raised to-surface p-8 text-center sm:p-14" data-reveal>
+          <div class="absolute inset-0 grid-pattern opacity-30" aria-hidden="true"></div>
+          <div class="relative">
+            <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Ready to build without the subscription stack?</h2>
+            <p class="mx-auto mt-4 max-w-xl text-gray-400">Join the marketplace hundreds of thousands of creators use to make professional content faster.</p>
+            <a href="https://promptedit.com" target="_blank" rel="noopener noreferrer" class="btn-primary mt-8">Get started on PromptEdit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/8 py-12">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-4 text-sm text-gray-600 sm:flex-row sm:px-6">
+      <p>© 2026 PromptEdit · ContentCreator.com marketplace</p>
+     
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
